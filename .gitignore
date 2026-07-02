@@ -1,0 +1,37 @@
+# 环境变量 — 包含 API Key，绝对不能提交
+.env
+
+# 向量数据库 — 本地数据，重建即可
+chroma_db/
+
+# 生成的文件 — 图片/PPT
+output/
+
+# 对话记录 — 个人隐私
+conversations/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 文档 — 论文等个人文件，仅保留示例
+docs/*.pdf
+docs/*.docx
+docs/*.txt
+docs/*.md
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db

@@ -1,0 +1,10 @@
+openai>=1.0.0
+chromadb>=0.4.0
+PyMuPDF>=1.23.0
+python-pptx>=0.6.0
+python-dotenv>=1.0.0
+# sentence-transformers 已不需要（改用千问 Embedding API）
+tavily-python>=0.3.0
+requests>=2.28.0
+python-docx>=0.8.0
+streamlit>=1.28.0
